@@ -1,0 +1,11 @@
+src/main/java/taskmanager/ui/MainController.java
+src/main/java/taskmanager/ui/MainApp.java
+src/main/java/taskmanager/util/AppLogger.java
+src/main/java/taskmanager/file/FileManager.java
+src/main/java/taskmanager/network/TaskClient.java
+src/main/java/taskmanager/network/TaskServer.java
+src/main/java/taskmanager/model/TaskManager.java
+src/main/java/taskmanager/model/Task.java
+src/main/java/taskmanager/db/DBConnection.java
+src/main/java/taskmanager/db/TaskDAO.java
+src/main/java/taskmanager/thread/AutoSaveThread.java

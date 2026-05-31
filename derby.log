@@ -1,0 +1,10 @@
+----------------------------------------------------------------
+Sun May 31 21:19:30 EEST 2026D001 : [0] The Apache Software Foundation - Apache Derby - 10.17.1.0 - (1913217), [1] a816c00e-019e-7f43-31c8-0000014e49f0, [2] /Users/ahmed/Downloads/TaskManager/TaskManager/TaskManagerDB, [3] jdk.internal.loader.ClassLoaders$AppClassLoader@2c7b84de, [4] file:/Users/ahmed/Downloads/TaskManager/TaskManager/lib/derby.jar
+java.vendor=Homebrew
+java.runtime.version=26.0.1
+user.dir=/Users/ahmed/Downloads/TaskManager/TaskManager
+os.name=Mac OS X
+os.arch=aarch64
+os.version=15.7.3
+derby.system.home=null
+C005 : [0] 

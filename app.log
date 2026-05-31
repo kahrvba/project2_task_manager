@@ -1,0 +1,38 @@
+[2026-05-31 19:40:40] TaskServer listening on port 9090
+[2026-05-31 19:41:17] TaskServer listening on port 9090
+[2026-05-31 19:56:03] TaskServer listening on port 9090
+[2026-05-31 19:56:30] TaskServer listening on port 9090
+[2026-05-31 20:03:22] TaskServer listening on port 9090
+[2026-05-31 20:03:48] TaskServer listening on port 9090
+[2026-05-31 20:03:51] AutoSave thread started.
+[2026-05-31 20:03:52] Application started.
+[2026-05-31 20:04:21] Binary backup saved to tasks_backup.ser
+[2026-05-31 20:04:21] AutoSave: backed up 0 tasks.
+[2026-05-31 20:04:51] Binary backup saved to tasks_backup.ser
+[2026-05-31 20:04:51] AutoSave: backed up 0 tasks.
+[2026-05-31 20:05:21] Binary backup saved to tasks_backup.ser
+[2026-05-31 20:05:21] AutoSave: backed up 0 tasks.
+[2026-05-31 20:05:22] Task added: Task{id=1, title='study discrete', dueDate='2026-07-10', completed=false}
+[2026-05-31 20:05:51] Binary backup saved to tasks_backup.ser
+[2026-05-31 20:05:51] AutoSave: backed up 1 tasks.
+[2026-05-31 20:06:09] Application shut down.
+[2026-05-31 21:19:30] TaskServer listening on port 9090
+[2026-05-31 21:19:30] AutoSave thread started.
+[2026-05-31 21:19:31] Application started.
+[2026-05-31 21:20:00] Binary backup saved to tasks_backup.ser
+[2026-05-31 21:20:00] AutoSave: backed up 1 tasks.
+[2026-05-31 21:20:06] Task added: Task{id=2, title='finish meal preps', dueDate='2026-04-04', completed=false}
+[2026-05-31 21:20:16] Task completed: Task{id=1, title='study discrete', dueDate='2026-07-10', completed=true}
+[2026-05-31 21:20:21] Task deleted id=1
+[2026-05-31 21:20:22] Exported 1 tasks to tasks_export.txt
+[2026-05-31 21:20:23] Binary backup saved to tasks_backup.ser
+[2026-05-31 21:20:25] Server received: GET_COUNT
+[2026-05-31 21:20:25] Client received: TASK_COUNT:1
+[2026-05-31 21:20:30] Binary backup saved to tasks_backup.ser
+[2026-05-31 21:20:30] AutoSave: backed up 1 tasks.
+[2026-05-31 21:21:00] Binary backup saved to tasks_backup.ser
+[2026-05-31 21:21:00] AutoSave: backed up 1 tasks.
+[2026-05-31 21:21:30] Binary backup saved to tasks_backup.ser
+[2026-05-31 21:21:30] AutoSave: backed up 1 tasks.
+[2026-05-31 21:22:00] Binary backup saved to tasks_backup.ser
+[2026-05-31 21:22:00] AutoSave: backed up 1 tasks.

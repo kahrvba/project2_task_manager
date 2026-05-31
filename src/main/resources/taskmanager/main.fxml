@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="taskmanager.ui.MainController"
+            prefWidth="900" prefHeight="600">
+
+    <!-- ── TOP: Title bar ────────────────────────────────────────────────── -->
+    <top>
+        <Label text="Personal Task Manager"
+               style="-fx-font-size:20px; -fx-font-weight:bold; -fx-padding:12 16;">
+        </Label>
+    </top>
+
+    <!-- ── CENTER: Table ─────────────────────────────────────────────────── -->
+    <center>
+        <TableView fx:id="taskTable" BorderPane.alignment="CENTER">
+            <columns>
+                <TableColumn fx:id="colId"      text="ID"       prefWidth="50"/>
+                <TableColumn fx:id="colTitle"   text="Title"    prefWidth="250"/>
+                <TableColumn fx:id="colDueDate" text="Due Date" prefWidth="120"/>
+                <TableColumn fx:id="colDone"    text="Done"     prefWidth="70"/>
+            </columns>
+            <placeholder><Label text="No tasks yet. Add one below!"/></placeholder>
+        </TableView>
+    </center>
+
+    <!-- ── RIGHT: Add Task Form ───────────────────────────────────────────── -->
+    <right>
+        <VBox spacing="8" prefWidth="240"
+              style="-fx-background-color:#f4f4f4; -fx-border-color:#ddd; -fx-border-width:0 0 0 1;">
+            <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+
+            <Label text="Add New Task" style="-fx-font-weight:bold; -fx-font-size:14px;"/>
+            <Separator/>
+
+            <Label text="Title *"/>
+            <TextField fx:id="titleField" promptText="Task title"/>
+
+            <Label text="Description"/>
+            <TextArea fx:id="descField" promptText="Optional description"
+                      prefRowCount="3" wrapText="true"/>
+
+            <Label text="Due Date (YYYY-MM-DD) *"/>
+            <TextField fx:id="dueDateField" promptText="2025-12-31"/>
+
+            <Button text="➕ Add Task" onAction="#handleAddTask"
+                    maxWidth="Infinity"
+                    style="-fx-background-color:#4CAF50; -fx-text-fill:white; -fx-font-weight:bold;"/>
+
+            <Separator/>
+            <Label text="Actions" style="-fx-font-weight:bold;"/>
+
+            <Button text="✅ Mark Complete"  onAction="#handleMarkComplete" maxWidth="Infinity"/>
+            <Button text="🗑 Delete Task"    onAction="#handleDeleteTask"   maxWidth="Infinity"/>
+
+            <Separator/>
+            <Label text="File &amp; Network" style="-fx-font-weight:bold;"/>
+
+            <Button text="📄 Export to Text" onAction="#handleExportText"  maxWidth="Infinity"/>
+            <Button text="💾 Backup (Binary)" onAction="#handleBackup"     maxWidth="Infinity"/>
+            <Button text="🌐 Get Task Count" onAction="#handleGetCount"    maxWidth="Infinity"/>
+        </VBox>
+    </right>
+
+    <!-- ── BOTTOM: Status bar ────────────────────────────────────────────── -->
+    <bottom>
+        <HBox style="-fx-background-color:#e8e8e8; -fx-border-color:#ccc; -fx-border-width:1 0 0 0;">
+            <padding><Insets top="6" right="12" bottom="6" left="12"/></padding>
+            <Label fx:id="statusLabel" text="Loading..."/>
+        </HBox>
+    </bottom>
+
+</BorderPane>
